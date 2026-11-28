@@ -7,7 +7,7 @@
         "beomyo_mod_info"
     ],
     "OPENAI_BASE_URL": "https://llm-ijcj80e06g322wkn.cn-beijing.maas.aliyuncs.com/compatible-mode/v1",
-    "OPENAI_API_KEY": "sk-a10c3a06bb644fbea7",
+    "OPENAI_API_KEY": "",
     "MODEL": "qwen3.7-flash-2026-07-15",
     "TRANSLATION_MAP": [
         [
